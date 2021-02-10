@@ -1,3 +1,9 @@
+Table of Contents
+=================
+
+   * [General](#general)
+      * [Writing metadata to files](#writing-metadata-to-files)
+
 # General
 
 ## Writing metadata to files

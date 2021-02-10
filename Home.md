@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [Atomic Parsley](./AtomicParsley.md)
+## Atomic Parsley
 
 ## Audacious
 
