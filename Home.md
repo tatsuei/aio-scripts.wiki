@@ -49,6 +49,8 @@ Table of Contents
    * [Appendix](./Bash/#appendix)
      * [M-notation](./Bash/#m-notation)
 
+[Table of Contents](#table-of-contents)
+
 ## CMD (Command Prompt)
 
 [General](./CMD/#general)
@@ -61,17 +63,31 @@ Table of Contents
   * [Get everything in "folder1" and move into "folder2".](./CMD/#get-everything-in-folder1-and-move-into-folder2)
 * [Removing files/folders](./CMD/#removing-filesfolders)
 
+[Table of Contents](#table-of-contents)
+
 ## Customisation
+
+[Table of Contents](#table-of-contents)
 
 ## Git
 
+[Table of Contents](#table-of-contents)
+
 ## Idle3
+
+[Table of Contents](#table-of-contents)
 
 ## Linux
 
+[Table of Contents](#table-of-contents)
+
 ## RClone
 
+[Table of Contents](#table-of-contents)
+
 ## Windows Services
+
+[Table of Contents](#table-of-contents)
 
 ## Miscellaneous
 
@@ -81,11 +97,15 @@ Table of Contents
 
 * [Writing metadata to files](./AtomicParsley/#writing-metadata-to-files)
 
+[Table of Contents](#table-of-contents)
+
 ### Audacious
 
 [General](./Audacious/#general)
 
 * [Repeat current playlist](./Audacious/#repeat-current-playlist)
 * [Repeat current song](./Audacious/#repeat-current-song)
+
+[Table of Contents](#table-of-contents)
 
 ## 
