@@ -2,6 +2,10 @@
 
 ## Atomic Parsley
 
+[General](./AtomicParsley.md/#general)
+
+* [Writing metadata to files](./AtomicParsley.md/#writing-metadata-to-files)
+
 ## Audacious
 
 ## Bash
