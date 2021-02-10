@@ -1,4 +1,18 @@
-# Table of Contents
+Table of Contents
+=================
+
+   * [Table of Contents](#table-of-contents)
+      * [Bash](#bash)
+      * [CMD (Command Prompt)](#cmd-command-prompt)
+      * [Customisation](#customisation)
+      * [Git](#git)
+      * [Idle3](#idle3)
+      * [Linux](#linux)
+      * [RClone](#rclone)
+      * [Windows Services](#windows-services)
+      * [Miscellaneous](#miscellaneous)
+         * [Atomic Parsley](#atomic-parsley)
+         * [Audacious](#audacious)
 
 ## Bash
 
