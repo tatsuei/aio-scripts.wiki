@@ -8,6 +8,11 @@
 
 ## Audacious
 
+[General](~/Audacious/#general)
+
+* [Repeat current playlist](~/Audacious/#repeat-current-playlist)
+* [Repeat current song](~/Audacious/#repeat-current-song)
+
 ## Bash
 
 ## CMD (Command Prompt)
