@@ -2,9 +2,9 @@
 
 ## Atomic Parsley
 
-[General](./AtomicParsley.md/#general)
+[General](./AtomicParsley/#general)
 
-* [Writing metadata to files](./AtomicParsley.md/#writing-metadata-to-files)
+* [Writing metadata to files](./AtomicParsley/#writing-metadata-to-files)
 
 ## Audacious
 
